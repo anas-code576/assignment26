@@ -1,0 +1,288 @@
+.navbar {
+    background-color: black;
+    display: flex;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    border-radius: 10px;
+position: sticky;
+
+}
+.nav-image{
+    position: relative;
+    left: 10px;
+}
+.nav-image img{
+height: 40px;
+width: 40px;
+margin-top: 0px;
+}
+.nav-items{
+    position: relative;
+    top: 10px;
+    left: 120px;
+}
+.nav-items a{
+text-decoration: none;
+margin-left: 150px;
+
+}
+.nav-items a:hover {
+color: white;
+}
+.b{
+    position: relative;
+}
+.b img{
+    margin-top: 10px;
+ border-radius: 10px; 
+height: 400px;
+width: 1245px;
+
+position: absolute;
+background-color: white;
+}
+.b h2{
+position: absolute;
+top: 100px;
+left: 600px;
+}
+.b h3{
+position: absolute;
+top: 160px;
+left: 540px;
+
+}
+.b p {
+position: absolute;
+top: 220px;
+left: 530px;
+font-weight: bold;
+}
+
+
+
+.b button{
+    border-radius: 5px;
+    border: none;
+    height: 30px;
+      position: absolute;
+      top: 300px;
+      left: 580px;
+width: 100px;
+font-family: Georgia, 'Times New Roman', Times, serif;
+background-color: orange;
+color: white;
+cursor: pointer;
+}
+.b button:hover{
+    color: black;
+}
+
+
+
+body{
+     width: 99%;
+    
+overflow-y: auto;
+    background-image: url(https://png.pngtree.com/thumb_back/fh260/background/20240601/pngtree-nice-picsart-cb-backgrounds-hd-phone-wallpaper-image_15846248.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+h1{
+    color: white;
+}
+.container {
+  display: flex;
+  gap: 20px;
+ 
+}
+
+.box {
+  width: 250px;
+  height: 250px;
+  border: 2px solid #333;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+  background: white;
+  margin-top: 500px;
+margin-left: 25px;
+}
+
+.box img {
+  width: 100px;
+  height: 100px;
+ 
+}
+
+.box h2 {
+  margin: 10px 0 5px;
+}
+
+.box p {
+  padding: 0 10px 10px;
+}
+.box button{
+height: 40px;
+width: 90px;
+border-radius: 10px;
+background-color: orange;
+color: white;
+border: none;
+cursor: pointer;
+}
+.box button:hover{
+    color: black;
+}
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #f5f5f5;
+}
+
+.heading{
+ text-align: center;
+    background-color: black;
+    color: white;
+    padding: 40px;
+    width: 94%;
+    margin-left: 3px;
+    border-radius: 10px;
+}
+.h2{
+ text-align: center;
+    background-color: black;
+    color: white;
+    padding: 20px;
+    width: 500px;
+    margin-left: 350px;
+border-radius: 10px;
+}
+.about{
+      display: flex;
+    width: 90%;
+    margin: 50px auto;
+    gap: 30px;
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+}
+.boxes{
+     width: 300px;
+  height: 300px;
+  border: 2px solid #333;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+  background: white;
+  margin-top: 0px;
+margin-left: 25px;
+}
+.boxes img {
+  width: 100px;
+  height: 100px;
+ 
+}
+
+.boxes h2 {
+  margin: 10px 0 5px;
+}
+
+.boxes p {
+  padding: 0 10px 10px;
+}
+.boxes button{
+height: 40px;
+width: 90px;
+border-radius: 10px;
+background-color: orange;
+color: white;
+border: none;
+cursor: pointer;
+}
+.boxes button:hover{
+    color: black;
+}
+
+
+
+
+
+
+
+
+
+.image {
+    width: 40%;
+}
+
+.image img {
+    width: 100%;
+    height: 300px;
+    border: 2px solid black;
+}
+
+.text {
+    width: 50%;
+}
+
+.text h2 {
+    font-size: 32px;
+}
+
+.text p {
+    font-size: 18px;
+  
+}
+
+.boxess {
+    display: flex;
+    width: 90%;
+    margin: auto;
+    gap: 20px;
+}
+
+.boxe {
+    width: 33.33%;
+    padding: 25px;
+    background-color: white;
+    border: 2px solid black;
+    text-align: center;
+}
+.boxe{
+ width: 250px;
+  height: 250px;
+  border: 2px solid #333;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+  background: white;
+  margin-top: 00px;
+margin-left: 25px;   
+}
+.boxe img {
+  width: 100px;
+  height: 100px;
+ 
+}
+
+.boxe h2 {
+  margin: 10px 0 5px;
+}
+
+.boxe p {
+  padding: 0 10px 10px;
+}
+.boxe button{
+height: 40px;
+width: 90px;
+border-radius: 10px;
+background-color: orange;
+color: white;
+border: none;
+cursor: pointer;
+}
+.boxe button:hover{
+    color: black;
+}

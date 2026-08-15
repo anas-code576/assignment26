@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #fffaf5;
+      color: #333;
+    }
+
+    .contact-section {
+      padding: 70px 8%;
+    }
+
+    .contact-title {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .contact-title h1 {
+      font-size: 42px;
+      color: #e85d04;
+      margin-bottom: 12px;
+    }
+
+    .contact-title p {
+      color: #777;
+      font-size: 17px;
+    }
+
+    .contact-container {
+      max-width: 1100px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: 1fr 1.3fr;
+      gap: 35px;
+    }
+
+ 
+    .contact-info {
+      background: #e85d04;
+      color: white;
+      padding: 40px;
+      border-radius: 15px;
+    }
+
+    .contact-info h2 {
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+
+    .contact-info > p {
+      line-height: 1.7;
+      margin-bottom: 30px;
+    }
+
+    .info-item {
+      display: flex;
+      gap: 15px;
+      margin-bottom: 25px;
+      align-items: flex-start;
+    }
+
+    .info-icon {
+      font-size: 24px;
+    }
+
+    .info-item h3 {
+      margin-bottom: 5px;
+      font-size: 17px;
+    }
+
+    .info-item p {
+      line-height: 1.5;
+      opacity: 0.9;
+    }
+
+    /* Form */
+    .contact-form {
+      background: white;
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+    }
+
+    .contact-form h2 {
+      font-size: 28px;
+      margin-bottom: 25px;
+      color: #333;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: bold;
+    }
+
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 14px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      outline: none;
+      font-size: 15px;
+      transition: 0.3s;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus {
+      border-color: #e85d04;
+    }
+
+    .form-group textarea {
+      height: 130px;
+      resize: none;
+    }
+
+    .submit-btn {
+      width: 100%;
+      padding: 15px;
+      background: #e85d04;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 17px;
+      font-weight: bold;
+      cursor: pointer;
+  
+    }
+
+    .submit-btn:hover {
+      background: #c94d00;
+    }
+
+ 
+    
+  </style>
+</head>
+<body>
+    <nav class="navbar">
+<div class="nav-image">
+<img src="logo.png" alt="">
+</div>
+<div class="nav-items">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="food.html">Food</a>
+<a href="contact.html" class="item">Contact</a>
+</div>
+    </nav>
+    
+  <section class="contact-section">
+
+    <div class="contact-title">
+      <h1>Contact Us</h1>
+      <p>We'd love to hear from you. Get in touch with us!</p>
+    </div>
+
+    <div class="contact-container">
+
+      <!-- Contact Information -->
+      <div class="contact-info">
+        <h2>Get In Touch</h2>
+
+        <p>
+          Have a question about our food, delivery, or menu?
+          Feel free to contact us. Our team is always happy to help.
+        </p>
+
+        <div class="info-item">
+         
+          <div>
+            <h3>Address</h3>
+            <p>123 Food Street, Karachi, Pakistan</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          
+          <div>
+            <h3>Phone</h3>
+            <p>+92 300 1234567</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+         
+          <div>
+            <h3>Email</h3>
+            <p>info@foodwebsite.com</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+         
+          <div>
+            <h3>Opening Hours</h3>
+            <p>Monday - Sunday<br>11:00 AM - 11:00 PM</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="contact-form">
+        <h2>Send Us a Message</h2>
+
+        <form id="contactForm">
+
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input
+              type="text"
+              id="name"
+              placeholder="Enter your name"
+             
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input
+              type="email"
+              id="email"
+              placeholder="Enter your email"
+             
+            >
+</div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input
+              type="tel"
+              id="phone"
+              placeholder="Enter your phone number"
+            >
+          </div>
+
+          <div class="form-group">
+  <label for="message">Your Message</label>
+            <textarea
+              id="message"
+   placeholder="Write your message..."
+              
+            ></textarea>
+          </div>
+
+ <button type="submit" class="submit-btn">
+            Send Message
+          </button>
+
+        </form>
+</div>
+
+    </div>
+</section>
+
+</body>
+</html>
